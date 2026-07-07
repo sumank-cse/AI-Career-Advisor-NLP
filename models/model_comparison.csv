@@ -1,0 +1,2 @@
+,Accuracy,F1-Score,CV-Accuracy,CV-Std
+Linear SVC (calibrated),0.8338,0.8313,0.8153,0.0027

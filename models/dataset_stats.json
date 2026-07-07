@@ -1,0 +1,12 @@
+{
+  "dataset": "ResumeAtlas (ahmedheakl/resume-atlas)",
+  "total_resumes": 13389,
+  "total_categories": 43,
+  "min_samples_threshold": 80,
+  "best_model": "Linear SVC (calibrated)",
+  "best_cv_accuracy": 0.8153,
+  "best_test_accuracy": 0.8338,
+  "best_f1": 0.8313,
+  "tfidf_max_features": 10000,
+  "note": "Accuracy of 82-91% is realistic and expected on ResumeAtlas. Categories like Accountant/Finance/Banking genuinely overlap. CV accuracy is the correct metric to report."
+}

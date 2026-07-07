@@ -1,0 +1,9 @@
+{
+  "best_model": "Linear SVC (calibrated)",
+  "test_accuracy": 0.8338,
+  "cv_accuracy": 0.8153,
+  "cv_std": 0.0027,
+  "f1_score": 0.8313,
+  "total_classes": 43,
+  "total_resumes": 13389
+}

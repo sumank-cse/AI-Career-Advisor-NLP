@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+
+# VS Code
+.vscode/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Models
+models/*.joblib
+models/*.pkl
+
+# Data (optional if dataset is large)
+# data/
+
+# Environment
+venv/
+.env

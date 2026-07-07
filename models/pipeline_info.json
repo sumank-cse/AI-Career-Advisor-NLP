@@ -1,0 +1,15 @@
+{
+  "cleaning_steps": [
+    "lowercase",
+    "remove_urls",
+    "remove_emails",
+    "remove_non_letters",
+    "tokenization",
+    "stopword_removal",
+    "lemmatization"
+  ],
+  "vectorizer": "TF-IDF",
+  "classifier": "Linear SVC (calibrated)",
+  "ngram_range": "(1,2)",
+  "confidence_method": "predict_proba / calibrated probabilities"
+}

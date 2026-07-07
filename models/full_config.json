@@ -1,0 +1,19 @@
+{
+  "dataset": "ResumeAtlas",
+  "huggingface_dataset": "ahmedheakl/resume-atlas",
+  "tfidf_params": {
+    "max_features": 10000,
+    "ngram_range": [
+      1,
+      2
+    ],
+    "sublinear_tf": true,
+    "min_df": 3,
+    "max_df": 0.85
+  },
+  "min_samples_threshold": 80,
+  "random_state": 42,
+  "test_size": 0.2,
+  "cv_folds": 5,
+  "best_model": "Linear SVC (calibrated)"
+}

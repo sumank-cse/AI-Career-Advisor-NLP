@@ -1,0 +1,341 @@
+{
+  "Data Scientist": {
+    "skills": [
+      "python",
+      "machine learning",
+      "deep learning",
+      "statistics",
+      "tensorflow",
+      "pytorch",
+      "pandas",
+      "numpy",
+      "sql",
+      "nlp",
+      "computer vision",
+      "sklearn",
+      "keras",
+      "r",
+      "tableau"
+    ],
+    "description": "Builds ML models and derives insights from large datasets.",
+    "avg_salary": "\u20b912\u201325 LPA",
+    "growth": "Very High",
+    "companies": [
+      "Google",
+      "Amazon",
+      "Microsoft",
+      "Flipkart",
+      "Ola"
+    ]
+  },
+  "Machine Learning Engineer": {
+    "skills": [
+      "python",
+      "mlops",
+      "docker",
+      "kubernetes",
+      "aws",
+      "azure",
+      "gcp",
+      "model deployment",
+      "tensorflow",
+      "pytorch",
+      "api",
+      "airflow",
+      "spark"
+    ],
+    "description": "Designs, trains, and deploys ML systems at production scale.",
+    "avg_salary": "\u20b915\u201335 LPA",
+    "growth": "Very High",
+    "companies": [
+      "Netflix",
+      "Uber",
+      "LinkedIn",
+      "Zomato",
+      "NVIDIA"
+    ]
+  },
+  "Full Stack Developer": {
+    "skills": [
+      "javascript",
+      "react",
+      "nodejs",
+      "html",
+      "css",
+      "mongodb",
+      "sql",
+      "rest api",
+      "git",
+      "docker",
+      "typescript",
+      "vue",
+      "angular",
+      "graphql"
+    ],
+    "description": "Builds complete web applications (frontend + backend).",
+    "avg_salary": "\u20b98\u201320 LPA",
+    "growth": "High",
+    "companies": [
+      "Infosys",
+      "TCS",
+      "Wipro",
+      "Startup ecosystem"
+    ]
+  },
+  "DevOps Engineer": {
+    "skills": [
+      "linux",
+      "docker",
+      "kubernetes",
+      "ci/cd",
+      "jenkins",
+      "aws",
+      "terraform",
+      "ansible",
+      "bash",
+      "git",
+      "prometheus",
+      "grafana",
+      "helm"
+    ],
+    "description": "Automates and streamlines software delivery pipelines.",
+    "avg_salary": "\u20b910\u201322 LPA",
+    "growth": "High",
+    "companies": [
+      "Amazon",
+      "HCL",
+      "Accenture",
+      "IBM"
+    ]
+  },
+  "Cybersecurity Analyst": {
+    "skills": [
+      "network security",
+      "penetration testing",
+      "vulnerability",
+      "firewall",
+      "siem",
+      "linux",
+      "python",
+      "kali",
+      "cryptography",
+      "compliance",
+      "risk management",
+      "owasp",
+      "splunk"
+    ],
+    "description": "Protects systems and networks from cyber threats.",
+    "avg_salary": "\u20b98\u201320 LPA",
+    "growth": "High",
+    "companies": [
+      "Deloitte",
+      "PwC",
+      "KPMG",
+      "Defense orgs"
+    ]
+  },
+  "Data Analyst": {
+    "skills": [
+      "excel",
+      "sql",
+      "power bi",
+      "tableau",
+      "python",
+      "statistics",
+      "data cleaning",
+      "visualization",
+      "reporting",
+      "dashboard",
+      "pandas",
+      "numpy"
+    ],
+    "description": "Analyses data to support business decisions.",
+    "avg_salary": "\u20b95\u201314 LPA",
+    "growth": "High",
+    "companies": [
+      "EY",
+      "Accenture",
+      "Amazon",
+      "MNCs"
+    ]
+  },
+  "Business Analyst": {
+    "skills": [
+      "business analysis",
+      "requirements",
+      "sql",
+      "excel",
+      "tableau",
+      "agile",
+      "scrum",
+      "stakeholder",
+      "jira",
+      "process improvement",
+      "bpmn",
+      "power bi"
+    ],
+    "description": "Bridges business needs and technical solutions.",
+    "avg_salary": "\u20b96\u201316 LPA",
+    "growth": "High",
+    "companies": [
+      "Capgemini",
+      "Cognizant",
+      "McKinsey",
+      "Deloitte"
+    ]
+  },
+  "Cloud Architect": {
+    "skills": [
+      "aws",
+      "azure",
+      "gcp",
+      "cloud",
+      "infrastructure",
+      "networking",
+      "serverless",
+      "terraform",
+      "microservices",
+      "cost optimization",
+      "vpc",
+      "lambda"
+    ],
+    "description": "Designs scalable cloud infrastructure for enterprises.",
+    "avg_salary": "\u20b918\u201340 LPA",
+    "growth": "Very High",
+    "companies": [
+      "Amazon",
+      "Microsoft",
+      "Google",
+      "Accenture"
+    ]
+  },
+  "HR Manager": {
+    "skills": [
+      "recruitment",
+      "talent acquisition",
+      "employee engagement",
+      "performance management",
+      "communication",
+      "leadership",
+      "hr policies",
+      "payroll",
+      "conflict resolution",
+      "interviewing",
+      "onboarding",
+      "hris"
+    ],
+    "description": "Manages employee recruitment and workforce planning.",
+    "avg_salary": "\u20b95\u201318 LPA",
+    "growth": "Moderate",
+    "companies": [
+      "TCS",
+      "Infosys",
+      "Wipro",
+      "Accenture",
+      "Deloitte"
+    ]
+  },
+  "Product Manager": {
+    "skills": [
+      "product strategy",
+      "roadmap",
+      "agile",
+      "scrum",
+      "user research",
+      "data analysis",
+      "sql",
+      "wireframing",
+      "stakeholder management",
+      "go-to-market",
+      "okr",
+      "a/b testing"
+    ],
+    "description": "Drives product vision, strategy, and execution.",
+    "avg_salary": "\u20b915\u201335 LPA",
+    "growth": "High",
+    "companies": [
+      "Groww",
+      "CRED",
+      "Swiggy",
+      "PhonePe"
+    ]
+  },
+  "Blockchain Developer": {
+    "skills": [
+      "blockchain",
+      "ethereum",
+      "solidity",
+      "smart contract",
+      "web3",
+      "cryptography",
+      "defi",
+      "nft",
+      "hyperledger",
+      "python",
+      "javascript",
+      "rust"
+    ],
+    "description": "Builds decentralized applications and smart contracts.",
+    "avg_salary": "\u20b910\u201330 LPA",
+    "growth": "Medium-High",
+    "companies": [
+      "WazirX",
+      "CoinDCX",
+      "startups",
+      "banks"
+    ]
+  },
+  "NLP Engineer": {
+    "skills": [
+      "nlp",
+      "bert",
+      "transformers",
+      "huggingface",
+      "spacy",
+      "nltk",
+      "python",
+      "text classification",
+      "ner",
+      "llm",
+      "fine-tuning",
+      "langchain",
+      "openai"
+    ],
+    "description": "Builds language understanding and generation systems.",
+    "avg_salary": "\u20b914\u201330 LPA",
+    "growth": "Very High",
+    "companies": [
+      "OpenAI",
+      "Anthropic",
+      "AI4Bharat",
+      "startups"
+    ]
+  },
+  "Accountant": {
+    "skills": [
+      "accounting",
+      "tally",
+      "gst",
+      "taxation",
+      "audit",
+      "excel",
+      "financial reporting",
+      "reconciliation",
+      "accounts payable",
+      "accounts receivable",
+      "balance sheet",
+      "tds",
+      "erp",
+      "sap"
+    ],
+    "description": "Manages financial records, audits, and tax compliance.",
+    "avg_salary": "\u20b93\u201312 LPA",
+    "growth": "Moderate",
+    "companies": [
+      "Big 4",
+      "Manufacturing",
+      "Banking",
+      "Govt"
+    ]
+  }
+}
